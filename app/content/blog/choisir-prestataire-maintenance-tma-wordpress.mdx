@@ -10,6 +10,9 @@ excerpt: 'Maintenance préventive, corrective et évolutive, délai d’interven
 
 import MdxIntroduction from '../../components/ui/MdxIntroduction'
 import Figure from '../../components/ui/Figure'
+import InfoCard from '../../components/ui/InfoCard'
+import Link from 'next/link'
+import { RouteLink } from '@lib/router'
 
 <MdxIntroduction>
   Un contrat de maintenance WordPress doit dire quatre choses par écrit : ce qui
@@ -18,6 +21,10 @@ import Figure from '../../components/ui/Figure'
   récupérez votre site le jour où vous partez. Si l’une des quatre manque, c’est
   elle qui vous coûtera cher.
 </MdxIntroduction>
+
+<InfoCard>
+**Vous cherchez directement un contrat ?** Mes contrats de maintenance WordPress démarrent à 39 € HT par mois : mises à jour testées sur pré-production, sauvegardes en France, surveillance toutes les heures et délai d’intervention écrit dans le contrat. <Link href={RouteLink.prestationTmaWordPress} className="text-orange underline hover:text-white">Voir les contrats de maintenance WordPress</Link>
+</InfoCard>
 
 Je maintiens plus de 150 sites WordPress, la plupart créés par d’autres prestataires. Ce guide reprend les clauses de mes propres contrats, avec leurs chiffres, pour que vous puissiez comparer n’importe quelle offre à quelque chose de concret.
 

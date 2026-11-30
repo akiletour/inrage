@@ -91,9 +91,9 @@ function Hero() {
           </Reveal>
           <Reveal i={1}>
             <p className="mt-6 max-w-[56ch] text-lg leading-8 text-(--home-muted)">
-              Mises à jour testées, sauvegardes en France, surveillance et
-              dépannage de votre site WordPress ou WooCommerce, par un
-              développeur freelance installé à La Rochelle. Plus de 150 sites
+              Mises à jour testées, sauvegardes en France, surveillance,
+              dépannage et support de votre site WordPress ou WooCommerce, par
+              un développeur freelance installé à La Rochelle. Plus de 150 sites
               sont sous infogérance inRage, en Charente-Maritime et dans toute
               la France.
             </p>
