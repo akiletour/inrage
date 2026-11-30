@@ -226,7 +226,7 @@ export default function Prestations() {
               href={RouteLink.prestationTma}
               className="home-btn home-btn-shine mt-8"
             >
-              Les offres de maintenance
+              Maintenance de site internet à La Rochelle
             </Link>
           </Reveal>
           <ul className="grid gap-4">
