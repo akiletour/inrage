@@ -20,7 +20,7 @@ import { getCanonicalUrl, RouteLink } from '@lib/router'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'inRage, sites web et applications à La Rochelle | Pascal Gault',
+  title: 'Création de site internet à La Rochelle | Pascal Gault, freelance',
   description:
     'Pascal Gault, développeur freelance à La Rochelle : sites WordPress, boutiques Prestashop, applications Symfony et React, maintenance et hébergement.',
   alternates: {
