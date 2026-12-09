@@ -34,7 +34,7 @@ import {
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Création de site internet à La Rochelle | Freelance - inRage',
+  title: 'Création de site vitrine et e-commerce : prix et étapes | inRage',
   description:
     'Création de site internet à La Rochelle : vitrine WordPress de 2 000 à 3 000 €, boutique à partir de 5 000 €, sur mesure Symfony et React. Devis sous 24 h.',
   alternates: {
