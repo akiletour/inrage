@@ -1,6 +1,6 @@
 #syntax=docker/dockerfile:1.28
 
-FROM node:26-alpine AS node_upstream
+FROM node:26.15.1-alpine AS node_upstream
 
 
 # Base stage for dev and build
