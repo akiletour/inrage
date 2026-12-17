@@ -50,7 +50,7 @@
     "@types/react-dom": "19.3.0",
     "@types/request-ip": "^0.0.41",
     "eslint": "^10.17.0",
-    "eslint-config-next": "16.5.2",
+    "eslint-config-next": "16.5.3",
     "eslint-config-prettier": "^10.2.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
