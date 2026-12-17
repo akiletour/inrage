@@ -82,7 +82,7 @@
       "sharp"
     ]
   },
-  "packageManager": "pnpm@10.34.9",
+  "packageManager": "pnpm@10.34.10",
   "volta": {
     "node": "26.15.1"
   },
