@@ -20,6 +20,7 @@ const SECTIONS = [
   { id: 'droits', title: 'Droits d’auteur' },
   { id: 'utilisation', title: 'Conditions d’utilisation' },
   { id: 'remarques', title: 'Remarques' },
+  { id: 'donnees', title: 'Données personnelles' },
   { id: 'cookies', title: 'Cookies et mesure d’audience' },
   { id: 'hebergement', title: 'Hébergement' },
 ]
@@ -67,7 +68,8 @@ export default function Legals() {
             <Reveal i={1}>
               <p className="mt-6 max-w-[58ch] text-lg leading-8 text-(--home-muted)">
                 Qui édite inrage.fr, où il est hébergé, ce que vous pouvez en
-                faire et comment son audience est mesurée.
+                faire, ce que deviennent vos données et comment son audience est
+                mesurée.
               </p>
             </Reveal>
           </div>
@@ -101,17 +103,20 @@ export default function Legals() {
         <div className="max-w-[68ch] space-y-14">
           <Section id="editeur" title="Éditeur du site">
             <p>
-              inRage SARL, représentée par Pascal Gault
+              inRage SARL au capital de 1 000 €, représentée par Pascal Gault
               <br />
-              10-14 rue Jean Perrin, 17000 La Rochelle
+              Siège : 10-14 rue Jean Perrin, 17000 La Rochelle
               <br />
-              Siret 813 430 592 00010, RCS La Rochelle
+              RCS La Rochelle 813 430 592, Siret 813 430 592 00010
+              <br />
+              TVA intracommunautaire FR29 813 430 592
               <br />
               Courriel : contact(at)inrage.fr, téléphone :{' '}
               <a href="tel:0682963889" className="home-link">
                 06 82 96 38 89
               </a>
             </p>
+            <p>Directeur de la publication : Pascal Gault.</p>
             <p>Ce site a été conçu, créé et développé par Pascal Gault.</p>
           </Section>
 
@@ -150,6 +155,80 @@ export default function Legals() {
             </p>
           </Section>
 
+          <Section id="donnees" title="Données personnelles">
+            <p>
+              inRage SARL est responsable des données que vous lui transmettez
+              par le formulaire de contact, la demande d’audit gratuit et le
+              chat.
+            </p>
+            <p>
+              Les deux formulaires recueillent votre nom, votre adresse e-mail,
+              votre téléphone, votre message et, pour l’audit, l’adresse de
+              votre site. À l’envoi, le serveur lit aussi votre adresse IP,
+              votre navigateur et la page d’où vous écrivez, pour filtrer le
+              spam.
+            </p>
+            <p>
+              Ces données servent à répondre à votre demande, puis à préparer un
+              audit ou un devis si vous le souhaitez. Ce traitement repose sur
+              les mesures précontractuelles prises à votre demande (article
+              6.1.b du RGPD). Le filtrage du spam repose sur l’intérêt légitime
+              d’inRage à protéger sa messagerie (article 6.1.f).
+            </p>
+            <p>
+              Seul Pascal Gault lit vos messages, et aucune donnée n’est vendue
+              ni cédée. Trois prestataires interviennent dans l’envoi :
+            </p>
+            <ul className="list-disc space-y-2 pl-6">
+              <li>
+                Mailjet (Sinch), qui achemine le message jusqu’à la messagerie
+                d’inRage, sur des serveurs situés dans l’Union européenne ;
+              </li>
+              <li>
+                Akismet (Automattic, États-Unis), qui reçoit votre nom, votre
+                e-mail, votre message, votre adresse IP et votre navigateur pour
+                détecter le spam ;
+              </li>
+              <li>
+                Slack (Salesforce, États-Unis), qui affiche une notification de
+                la demande.
+              </li>
+            </ul>
+            <p>
+              Les transferts vers les États-Unis sont encadrés par le Data
+              Privacy Framework UE-États-Unis, auquel Automattic et Salesforce
+              ont adhéré.
+            </p>
+            <p>
+              Le chat tourne sur un Chatwoot installé sur les serveurs d’inRage.
+              Vos messages et l’adresse e-mail que vous y laissez y restent. Il
+              dépose un cookie technique pour retrouver votre conversation d’une
+              page à l’autre. Les erreurs techniques du site partent vers un
+              Sentry, lui aussi hébergé par inRage, sans adresse IP ni cookie.
+            </p>
+            <p>
+              Une demande qui ne débouche pas sur un contrat est supprimée un an
+              après le dernier échange. Si elle aboutit, elle rejoint le dossier
+              client et suit les durées de conservation légales.
+            </p>
+            <p>
+              Vous pouvez accéder à vos données, les faire corriger ou effacer,
+              en limiter l’usage, vous opposer à leur traitement ou en demander
+              une copie portable. Écrivez à contact(at)inrage.fr, vous aurez une
+              réponse sous un mois au plus. Si elle ne vous satisfait pas, vous
+              pouvez adresser une réclamation à la{' '}
+              <a
+                href="https://www.cnil.fr/fr/plaintes"
+                target="_blank"
+                rel="noreferrer"
+                className="home-link"
+              >
+                CNIL
+              </a>
+              .
+            </p>
+          </Section>
+
           <Section id="cookies" title="Cookies et mesure d’audience">
             <p>
               Ce site mesure son audience avec Matomo, un outil libre installé
@@ -178,12 +257,14 @@ export default function Legals() {
 
           <Section id="hebergement" title="Hébergement">
             <p>
-              Le site inrage.fr est hébergé sur les serveurs d’inRage, installés
-              dans une baie du centre de données OVHcloud de Gravelines (Nord,
-              France). Les données ne quittent pas la France.
+              Le site inrage.fr est hébergé par inRage SARL (coordonnées
+              ci-dessus) sur ses propres serveurs, installés dans une baie du
+              centre de données OVHcloud de Gravelines (Nord, France). Les
+              données du site ne quittent pas la France.
             </p>
             <p>
-              OVH SAS, 2 rue Kellermann, 59100 Roubaix, France,{' '}
+              OVH SAS, 2 rue Kellermann, 59100 Roubaix, France, téléphone +33 9
+              72 10 10 07,{' '}
               <a
                 href="https://www.ovhcloud.com/fr/"
                 target="_blank"
