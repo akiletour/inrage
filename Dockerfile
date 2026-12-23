@@ -1,4 +1,4 @@
-#syntax=docker/dockerfile:1.28
+#syntax=docker/dockerfile:1.29
 
 FROM node:26.15.1-alpine AS node_upstream
 
